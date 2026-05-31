@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CogniTech | Cybernetic Neuro-Therapy</title>
+    <meta name="description" content="Restoring mental health and cognitive function through advanced neural interfaces.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Using highly geometric, futuristic but clean fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hex-background"></div>
+    
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo-container">
+                <svg class="logo-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                    <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <div class="logo-text">COGNI<span>TECH</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">THE SCIENCE</a></li>
+                <li><a href="#applications">APPLICATIONS</a></li>
+                <li><a href="#compatibility">SCREENING</a></li>
+            </ul>
+            <button class="btn btn-outline" onclick="document.getElementById('compatibility').scrollIntoView({behavior: 'smooth'})">EVALUATE</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-container">
+                <div class="badge">CLINICAL STAGE STARTUP</div>
+                <h1 class="hero-title">HEALING THROUGH<br><span class="amber-text">CYBERNETICS</span></h1>
+                <p class="hero-subtitle">We develop non-invasive neural interfaces designed to assist in the treatment of PTSD, cognitive decline, and severe anxiety. A new era of medical augmentation.</p>
+                
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="document.getElementById('compatibility').scrollIntoView({behavior: 'smooth'})">BEGIN SCREENING</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="brain-hologram">
+                    <div class="ring outer"></div>
+                    <div class="ring inner"></div>
+                    <div class="core"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="applications" id="applications">
+            <h2 class="section-heading">CLINICAL <span class="amber-text">APPLICATIONS</span></h2>
+            <div class="cards-grid">
+                <div class="app-card">
+                    <div class="card-line"></div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Trauma & PTSD</h3>
+                    <p>Our interface selectively modulates amygdala response patterns to help patients safely process traumatic memories without sensory overload.</p>
+                </div>
+                <div class="app-card">
+                    <div class="card-line"></div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    </div>
+                    <h3>Cognitive Decline</h3>
+                    <p>Providing synthetic synaptic bridging to support memory retention and clarity in patients suffering from early-stage neurodegeneration.</p>
+                </div>
+                <div class="app-card">
+                    <div class="card-line"></div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <h3>Anxiety Regulation</h3>
+                    <p>Real-time nervous system monitoring that delivers precise neuro-stimuli to calm the physiological symptoms of panic attacks instantly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="screening" id="compatibility">
+            <div class="screening-container">
+                <div class="screening-form">
+                    <h2 class="section-heading">NEURAL <span class="amber-text">SCREENING</span></h2>
+                    <p>Run a preliminary diagnostic to check if you are a candidate for Phase 2 clinical trials.</p>
+                    
+                    <form id="analyze-form">
+                        <div class="form-group">
+                            <label>Patient ID / Name</label>
+                            <input type="text" id="patient-name" required placeholder="Enter identifier...">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label>Age</label>
+                                <input type="number" id="patient-age" required min="18" max="90" placeholder="Years">
+                            </div>
+                            <div class="form-group half">
+                                <label>Target Condition</label>
+                                <select id="patient-condition" required>
+                                    <option value="" disabled selected>Select condition...</option>
+                                    <option value="PTSD">PTSD / Trauma</option>
+                                    <option value="Memory">Cognitive Decline</option>
+                                    <option value="Anxiety">Severe Anxiety</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100" id="analyze-btn">INITIATE SCAN</button>
+                    </form>
+                </div>
+                
+                <div class="screening-results">
+                    <div class="diagnostic-panel">
+                        <div class="panel-header">
+                            DIAGNOSTIC OUTPUT
+                        </div>
+                        <div class="panel-body" id="diagnostic-output">
+                            <p class="status-idle">SYSTEM READY. AWAITING INPUT.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-container">
+                <svg class="logo-mark small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                </svg>
+                <div class="logo-text">COGNI<span>TECH</span></div>
+            </div>
+            <p>&copy; 2026 CogniTech Medical Cybernetics. IIT Bombay.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
